@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>org.vangelroc.product.ashari.client.windows</groupId>
+    <artifactId>vngroc-ashari-windows-x64</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.1.1</version>
+    </parent>
+
+
+    <modules>
+        <module>ashari-boot</module>
+        <module>ashari-application</module>
+        <module>ashari-core</module>
+        <module>ashari-configuration</module>
+        <module>ashari-platform</module>
+        <module>ashari-infrastructure</module>
+        <module>ashari-domain</module>
+        <module>ashari-spi</module>
+        <module>ashari-observability</module>
+        <module>ashari-deployment</module>
+        <module>ashari-application/ashari-application-service</module>
+        <module>ashari-ui</module>
+        <module>ashari-ui-fxshell</module>
+    </modules>
+
+
+
+    <properties>
+        <ash.spring-boot.version>4.1.1</ash.spring-boot.version>
+        <ash.javafx.version>27.0.1.1</ash.javafx.version>
+        <ash.javafx-mvn-plugin>0.0.8</ash.javafx-mvn-plugin>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-dependencies</artifactId>
+                <version>${ash.spring-boot.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <dependency>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-controls</artifactId>
+                <version>${ash.javafx.version}</version>
+            </dependency>
+
+            <dependency>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-graphics</artifactId>
+                <version>${ash.javafx.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
+
+    <build>
+        <pluginManagement>
+            <plugins>
+                <plugin>
+                    <groupId>org.apache.maven.plugins</groupId>
+                    <artifactId>maven-compiler-plugin</artifactId>
+                    <version>3.16.0</version>
+
+                    <configuration>
+                        <release>${maven.compiler.release}</release>
+                    </configuration>
+                </plugin>
+
+                <plugin>
+                    <groupId>org.openjfx</groupId>
+                    <artifactId>javafx-maven-plugin</artifactId>
+                    <version>${ash.javafx-mvn-plugin}</version>
+                    <configuration>
+                        <mainClass>org.vangelroc.product.ashari.windows.x64.boot</mainClass>
+                    </configuration>
+                </plugin>
+            </plugins>
+        </pluginManagement>
+    </build>
+
+</project>
