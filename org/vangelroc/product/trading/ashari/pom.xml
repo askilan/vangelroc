@@ -22,6 +22,15 @@
         <module>
             vngroc-ashari-client/vngroc-ashari-client-windows/vngroc-ashari-windows-arm64/ashari-ui/ashari-ui-auth/ashari-ui-layout
         </module>
+        <module>vngroc-ashari-platform/vngroc-ashari-platform-infrastructure</module>
+        <module>vngroc-ashari-platform/vngroc-ashari-platform-security</module>
+        <module>vngroc-ashari-platform/vngroc-ashari-platform-shared-core</module>
+        <module>vngroc-ashari-platform/vngroc-ashari-platform-observability</module>
+        <module>vngroc-ashari-server/vngroc-ashari-server-standard</module>
+        <module>vngroc-ashari-server/vngroc-ashari-server-standard/ashari-server-standard-boot</module>
+        <module>vngroc-ashari-server/vngroc-ashari-server-standard/ashari-server-standard-application</module>
+        <module>vngroc-ashari-server/vngroc-ashari-server-standard/ashari-server-standard-gateway</module>
+        <module>vngroc-ashari-server/vngroc-ashari-server-standard/ashari-server-standard-domain</module>
     </modules>
 
 

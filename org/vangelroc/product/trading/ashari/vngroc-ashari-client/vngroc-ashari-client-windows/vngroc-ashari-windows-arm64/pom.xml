@@ -27,7 +27,6 @@
         <module>ashari-spi</module>
         <module>ashari-observability</module>
         <module>ashari-deployment</module>
-        <module>ashari-application/ashari-application-service</module>
         <module>ashari-ui</module>
         <module>ashari-ui-fxshell</module>
     </modules>
@@ -78,7 +77,7 @@
                     <version>3.16.0</version>
 
                     <configuration>
-                        <release>${maven.compiler.release}</release>
+                        <release>25</release>
                     </configuration>
                 </plugin>
 
