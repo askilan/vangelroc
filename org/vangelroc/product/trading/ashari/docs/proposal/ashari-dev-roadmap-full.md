@@ -6,20 +6,20 @@
 > **Primary Product:** Ashari  
 > **Product Category:** Financial Technology / Cryptocurrency Trading  
 > **Blockchain Ecosystem:** Solana  
-> **Project Type:** Multi-Platform Desktop Trading Application and Corporate Website  
-> **Application Architecture:** Independent Desktop Client and Platform Server  
-> **Primary Technologies:** Java, JavaFX, Vaadin, Spring Framework, Maven, Netty, Jetty, Sava etc.  
-> **Corporate Website:** Vangelroc Early Platform  
-> **Target Desktop Platforms:** Windows, macOS, Linux, and future supported platforms  
+> **Project Type:** Multi-Platform Desktop Application and Corporate Website  
+> **Primary Architecture:** Modular Client, Server, and Platform Architecture  
+> **Primary Technologies:** Java, JavaFX, Spring Framework, Maven, PostgreSQL, jOOQ, Netty, Jetty, HTTP, WebSocket, Sava  
+> **Corporate Website:** Vangelroc Corporate Website  
+> **Target Desktop Platforms:** Windows, macOS, Linux  
 > **Development Duration:** 18 Months  
-> **Total Proposed Budget:** $350,000 USD  
 > **Corporate Website Development:** 3 Months  
-> **Ashari Client and Server Development:** 15 Months  
-> **Primary Development Objective:** Production-Grade Release  
-> **Funding Status:** Proposed / Awaiting Solana Funding Decision  
+> **Ashari Development:** 15 Months  
+> **Total Proposed Budget:** $350,000 USD  
+> **Primary Development Objective:** Initial Production-Grade Release  
+> **Funding Status:** Proposed / Awaiting Funding Decision  
 > **Document Status:** PROPOSED  
-> **Version:** 2.0  
-> **Last Updated:** 2026-12-10  
+> **Version:** 3.0  
+> **Last Updated:** 2026-12-11  
 > **Maintained By:** Vangelroc Engineering
 
 ---
@@ -28,497 +28,718 @@
 
 Vangelroc proposes an 18-month development program with a total funding allocation of **$350,000 USD**.
 
-The program consists of two major development initiatives:
+The program consists of two primary development initiatives:
 
 1. Establishing the official Vangelroc corporate website.
-2. Developing Ashari into a production-grade, multi-platform Solana trading application, including its desktop client and independent platform server.
+2. Developing Ashari into a production-grade, multi-platform Solana trading application.
 
-The development program is divided into two consecutive stages.
+Ashari will be developed using a modular architecture consisting of three primary architectural components:
 
-| Development Stage | Duration | Budget |
+- **Ashari Client:** Multi-platform desktop applications and user-facing functionality.
+- **Ashari Server:** Independent backend application, APIs, and product-specific business services.
+- **Ashari Platform:** Shared technical capabilities, reusable infrastructure, and platform services.
+
+The corporate website will establish Vangelroc's public presence, introduce its products, and provide an official location for company information and future initiatives.
+
+The Ashari development program will establish the technical foundations, implement the trading application, integrate Solana infrastructure, and prepare the product for production deployment.
+
+## 1.1 Program Allocation
+
+| Development Initiative | Duration | Budget |
 |---|---:|---:|
 | Vangelroc Corporate Website | 3 Months | $35,000 |
-| Ashari Application and Platform Server | 15 Months | $285,000 |
+| Ashari Development | 15 Months | $285,000 |
 | Contingency Reserve | Throughout 18 Months | $30,000 |
 | **Total** | **18 Months** | **$350,000** |
 
-The corporate website establishes Vangelroc's public presence, provides an official location for product information, and introduces Ashari and other startup initiatives.
+## 1.2 Primary Objectives
 
-The remaining 15 months are dedicated to Ashari engineering, covering application architecture, platform infrastructure, blockchain integration, wallet connectivity, transaction execution, trading capabilities, security, quality assurance, multi-platform distribution, and production deployment.
+The program aims to deliver:
 
-The ultimate objective is to deliver a functioning, tested, documented, maintainable, and production-grade application.
+- An officially deployed Vangelroc corporate website.
+- An established Ashari product architecture.
+- An executable multi-platform desktop application.
+- An independent Ashari backend platform.
+- Reusable platform infrastructure.
+- Solana RPC and blockchain integration.
+- Wallet connectivity and transaction management.
+- Cryptocurrency market information and token discovery.
+- Trading and swap execution capabilities.
+- Portfolio and asset management.
+- Application security and authentication.
+- Automated testing and quality assurance.
+- Production deployment and distribution.
+- Technical and operational documentation.
 
-This roadmap also establishes a foundation for future development beyond the initial production-grade release.
+The initial development commitment ends with a production-grade Ashari release, not the maximum possible maturity of every component listed in the long-term architecture.
 
-# 2. Development Objectives
+---
 
-The entire development program has the following objectives.
+# 2. Overall Development Architecture
 
-## 2.1 Vangelroc Corporate Website
+## 2.1 Primary Architectural Structure
 
-Establish an official corporate website that represents Vangelroc and its products.
-
-The website must provide:
-
-- Official company information.
-- Company overview and introduction.
-- Product and platform presentations.
-- Ashari product information.
-- Additional startup and product pages.
-- Company contact information.
-- Documentation and announcement pages where applicable.
-- Responsive desktop and mobile layouts.
-- Basic search engine optimization.
-- Secure website hosting.
-- Maintainable website infrastructure.
-
-## 2.2 Ashari Multi-Platform Desktop Application
-
-Develop Ashari as a multi-platform cryptocurrency trading desktop application.
-
-Ashari must eventually provide:
-
-- Solana blockchain connectivity.
-- RPC communication.
-- Wallet connectivity.
-- Account and asset information.
-- Blockchain transaction management.
-- Token discovery.
-- Market information.
-- Trading and swap execution.
-- Portfolio management.
-- Transaction history.
-- Authentication and application security.
-- Application configuration.
-- Notifications and diagnostics.
-- Multi-platform desktop distribution.
-- Production-grade reliability and maintainability.
-
-## 2.3 Ashari Platform Server
-
-Develop an independent server-side platform that supports Ashari desktop clients.
-
-The server must provide the necessary backend capabilities for:
-
-- Application API communication.
-- User and account management.
-- Authentication and authorization.
-- Session management.
-- Data persistence.
-- Platform configuration.
-- External service integrations.
-- Market information aggregation where appropriate.
-- Application-level services.
-- Operational monitoring.
-- Security enforcement.
-- API versioning.
-- Future platform expansion.
-
-The server and desktop client are separate development deliverables.
-
-They must have clearly defined responsibilities and communication contracts.
-
-# 3. Project Scope and Development Boundaries
-
-## 3.1 Ashari Client
-
-The Ashari client is the user-facing desktop application.
-
-Its responsibility is to provide the interface and client-side functionality through which users interact with Ashari.
-
-The client includes:
-
-- Desktop application bootstrap.
-- User interface.
-- Navigation.
-- Authentication interface.
-- Trading interface.
-- Wallet interface.
-- Portfolio interface.
-- Market information.
-- Transaction history.
-- Client-side application services.
-- Secure communication with the Ashari server.
-- Supported wallet integrations.
-- Local application configuration.
-- Desktop packaging and distribution.
-
-## 3.2 Ashari Server
-
-The Ashari server is the independent backend platform supporting Ashari clients.
-
-Its responsibility is to provide server-side services, application APIs, data management, security enforcement, and integrations.
-
-The server includes:
-
-- Server bootstrap.
-- API gateway.
-- Application services.
-- Domain services.
-- Infrastructure integrations.
-- Database and persistence.
-- User infrastructure.
-- Authentication and authorization.
-- Security infrastructure.
-- External service integrations.
-- Solana integration services where appropriate.
-- Logging and observability.
-- Deployment and operational infrastructure.
-
-## 3.3 Client and Server Relationship
-
-The intended high-level communication architecture is:
+Ashari follows a three-component architecture.
 
 ```text
-                 VANGELROC
-                     |
-          ASHARI APPLICATION PLATFORM
-                     |
-          +----------+----------+
-          |                     |
-     ASHARI CLIENT         ASHARI SERVER
-          |                     |
-     Desktop UI             API Gateway
-          |                     |
-     Application           Application
-       Services               Services
-          |                     |
-     Client-Side             Domain
-     Integration             Services
-          |                     |
-     Wallet Bridge         Infrastructure
-          |                     |
-     Server API       +----------+----------+
-          |           |          |          |
-          +--------> Database  Solana    External
-                      |         RPC      Services
-                      |          |          |
-                      +----------+----------+
+                         VANGELROC
+                             |
+                             |
+                    ASHARI PRODUCT
+                             |
+               +-------------+-------------+
+               |             |             |
+               v             v             v
+         ASHARI CLIENT  ASHARI SERVER  ASHARI PLATFORM
+               |             |             |
+               |             |             |
+         Desktop UI      Backend API    Shared Services
+         Application     Business       Infrastructure
+         Wallet UI       Services       Security
+         Trading UI      Domain         Networking
+         Portfolio UI    Integration    Persistence
+               |             |             |
+               +-------------+-------------+
+                             |
+                       External Systems
+                             |
+                 +-----------+-----------+
+                 |           |           |
+                 v           v           v
+              Solana      Market       External
+               RPC         Data        Providers
 ```
 
-This diagram represents the intended responsibility boundaries, not a finalized implementation architecture.
+This architecture establishes independent development boundaries while allowing the components to communicate through defined contracts.
 
-The existing client and server repository structures are development foundations and are not considered finalized architectural decisions.
+## 2.2 Architectural Responsibilities
 
-Their architecture may be reorganized throughout the project.
+| Component | Primary Responsibility |
+|---|---|
+| Ashari Client | Desktop application, user experience, and client-side functionality. |
+| Ashari Server | Backend execution, business logic, APIs, and product services. |
+| Ashari Platform | Reusable technical infrastructure and shared platform capabilities. |
 
-# 4. Multi-Platform Application Strategy
+The three components represent the primary architectural ownership boundaries.
 
-Ashari is not intended to be a Windows-only application.
+Individual modules, packages, and libraries are implementation details within these boundaries.
 
-It is designed as a multi-platform desktop product.
+## 2.3 Architectural Principles
 
-## 4.1 Initial Target Platforms
+The architecture must follow these principles:
 
-| Platform | Target Architecture | Priority |
-|---|---|---|
-| Windows | x64 | Primary |
-| macOS | Apple Silicon ARM64 | Primary |
-| macOS | Intel x64 | Secondary, subject to compatibility |
-| Linux | x64 | Primary |
-| Linux | ARM64 | Future compatibility target |
-| Other desktop environments | Subject to evaluation | Future |
+1. Separation of concerns.
+2. Modular development.
+3. Independent component responsibilities.
+4. Explicit dependency boundaries.
+5. Reusable platform capabilities.
+6. Independent client and server development.
+7. Platform-independent business logic where practical.
+8. Extensible external integrations.
+9. Independently testable components.
+10. Maintainable dependency management.
+11. Controlled application lifecycle management.
+12. Long-term architectural extensibility.
 
-The actual platform support matrix must be verified through development, testing, packaging, and distribution.
+---
 
-## 4.2 Multi-Platform Engineering Requirements
+# 3. Vangelroc Corporate Website
 
-The application must establish:
-
-- Platform-independent business logic.
-- Platform-independent domain models.
-- Reusable application services.
-- A consistent presentation architecture.
-- Platform-specific runtime configurations.
-- Platform-specific packaging.
-- Platform-specific installation procedures.
-- Platform compatibility testing.
-- Operating-system-specific integration adapters where necessary.
-- Consistent application behavior across supported environments.
-
-## 4.3 Important Platform Considerations
-
-Windows, macOS, and Linux have different runtime, packaging, security, and operating-system integration requirements.
-
-Therefore, Ashari must not assume that a successful Windows build automatically means that macOS and Linux are supported.
-
-Each target platform requires independent build verification and testing.
-
-The project will prioritize 64-bit desktop environments.
-
-32-bit compatibility will be evaluated separately and will not be promised unless the required Java runtime, JavaFX dependencies, libraries, and operating-system environments can support it reliably.
-
-# 5. Development Duration and Deadlines
-
-The complete program must be executed within 18 months.
-
-The development schedule is divided into the following stages.
-
-| Stage | Start | Deadline | Duration |
-|---|---|---|---:|
-| Vangelroc Website | Month 1 | Month 3 | 3 Months |
-| Ashari Tier 1 | Month 4 | Month 6 | 3 Months |
-| Ashari Tier 2 | Month 7 | Month 10 | 4 Months |
-| Ashari Tier 3 | Month 10 | Month 14 | 5 Months |
-| Ashari Tier 4 | Month 14 | Month 18 | 5 Months |
-| **Total** | **Month 1** | **Month 18** | **18 Months** |
-
-Some Ashari milestones will run concurrently.
-
-The schedule is based on dependencies and expected engineering workloads rather than requiring every milestone to be completed sequentially.
-
-**Final deadline:** End of Month 18.
-
-All required initial production-release acceptance criteria must be completed within this period.
-
-# 6. Complete Budget Allocation
-
-## 6.1 Total Funding
-
-<figure></figure>
-
-| Budget Category | Allocation |
-|---|---:|
-| Vangelroc Website | $35,000 |
-| Ashari Application Development | $285,000 |
-| Contingency Reserve | $30,000 |
-| **TOTAL** | **$350,000** |
-
-The contingency reserve represents approximately 8.57% of the total funding.
-
-It is reserved for approved unexpected engineering requirements, infrastructure expenses, compatibility issues, and other justified project risks.
-
-It is not automatically available for discretionary spending.
-
-## 6.2 Budget Allocation by Development Stage
-
-| Development Stage | Budget |
-|---|---:|
-| Website Development | $35,000 |
-| Ashari Tier 1 — Foundation | $60,000 |
-| Ashari Tier 2 — Platform and Blockchain Infrastructure | $75,000 |
-| Ashari Tier 3 — Trading and Application Capabilities | $85,000 |
-| Ashari Tier 4 — Production Engineering and Release | $65,000 |
-| Contingency Reserve | $30,000 |
-| **Total** | **$350,000** |
-
-## 6.3 Budget Management Principles
-
-The budget must be managed through:
-
-- Milestone-based allocation.
-- Documented expenses.
-- Engineering compensation.
-- Infrastructure and hosting costs.
-- Development tools and licenses.
-- External service costs.
-- Testing and quality assurance.
-- Security assessment expenses.
-- Distribution and release expenses.
-- Approved contingency spending.
-
-Every major expense should have a documented purpose and relationship to the development objectives.
-
-# 7. Vangelroc Website Development
-
-**Duration:** 3 Months  
+**Duration:** Months 1–3  
 **Budget:** $35,000 USD  
 **Deadline:** End of Month 3
 
-The initial stage establishes Vangelroc's public corporate presence.
+The corporate website is an independent and mandatory deliverable within the initial development program.
 
-The website is an independent development deliverable and is not considered part of the Ashari application itself.
+It is not part of the Ashari desktop client, server, or platform.
 
-## vngroc-web-001 — Corporate Identity and Website Requirements
+Its purpose is to establish Vangelroc's public identity and provide an official presentation of its company, products, and development initiatives.
+
+## 3.1 Website Requirements
+
+The website should provide:
+
+- Corporate landing page.
+- Company overview.
+- Company identity and introduction.
+- Product and platform presentations.
+- Ashari product presentation.
+- Additional startup and product pages.
+- Company contact information.
+- Documentation pages where applicable.
+- Announcements and updates where applicable.
+- Responsive desktop and mobile layouts.
+- Basic search engine optimization.
+- Website security.
+- Production hosting.
+- Website monitoring.
+- Maintainable deployment infrastructure.
+
+## 3.2 Website Milestones
+
+### vngroc-web-001 — Corporate Identity and Website Architecture
 
 **Schedule:** Month 1  
-**Budget:** $8,000  
-**Category:** Product and Web Planning  
-**Status:** PROPOSED
+**Budget:** $8,000
 
-### Objective
+**Objective:** Establish the website's identity, structure, requirements, and visual direction.
 
-Establish the corporate website's identity, structure, content requirements, and visual direction.
+**Scope:**
 
-### Scope
-
-- Define the official website structure.
+- Define corporate website requirements.
 - Establish company introduction and overview.
-- Define product presentation requirements.
-- Establish Ashari product presentation.
-- Define additional startup pages.
-- Establish navigation and page hierarchy.
+- Define product presentation structure.
+- Establish Ashari product presentation requirements.
+- Define navigation and page hierarchy.
+- Establish visual identity.
 - Define responsive design requirements.
-- Establish visual design standards.
-- Define hosting and deployment requirements.
-- Establish website security requirements.
+- Establish hosting and deployment requirements.
+- Define website security requirements.
 
-### Deliverables
+**Deliverables:**
 
 - Website Requirements Document.
 - Website Architecture.
 - Website Sitemap.
 - Corporate Design Specification.
-- Product Page Specification.
+- Product Presentation Specification.
 - Website Deployment Plan.
 
-### Acceptance Criteria
-
-- Corporate website requirements are approved.
-- Page structure is documented.
-- Product presentation requirements are defined.
-- Design direction is established.
-
-## vngroc-web-002 — Website Development and Integration
+### vngroc-web-002 — Corporate Website Development
 
 **Schedule:** Months 1–2  
-**Budget:** $17,000  
-**Category:** Web Engineering  
-**Status:** PROPOSED
+**Budget:** $17,000
 
-### Objective
+**Objective:** Implement the official Vangelroc corporate website.
 
-Implement the official Vangelroc website.
-
-### Scope
+**Scope:**
 
 - Develop corporate landing page.
 - Develop company information pages.
 - Develop Ashari product page.
-- Establish additional startup/product pages.
-- Implement navigation.
+- Develop additional startup and product pages.
+- Implement website navigation.
 - Implement responsive layouts.
 - Implement contact functionality.
-- Establish website content management where appropriate.
-- Implement basic search engine optimization.
+- Establish content management where appropriate.
+- Implement basic SEO.
 - Implement website security controls.
-- Integrate analytics with appropriate privacy controls.
-- Establish website performance optimization.
+- Establish privacy-conscious analytics where appropriate.
+- Optimize website performance.
 
-### Deliverables
+**Deliverables:**
 
 - Vangelroc Corporate Website.
 - Corporate Landing Page.
 - Ashari Product Page.
-- Additional Startup Pages.
+- Additional Product Pages.
 - Responsive Website Interface.
 - Contact Functionality.
 - Website Configuration.
 - Website Documentation.
 
-### Acceptance Criteria
-
-- Website pages are functional.
-- Responsive layouts are verified.
-- Navigation works correctly.
-- Website security requirements are satisfied.
-- Website performance is validated.
-
-## vngroc-web-003 — Website Deployment and Public Release
+### vngroc-web-003 — Website Deployment and Public Release
 
 **Schedule:** Month 3  
-**Budget:** $10,000  
-**Category:** Deployment and Release  
-**Status:** PROPOSED
+**Budget:** $10,000
 
-### Objective
+**Objective:** Deploy and publish the official Vangelroc website.
 
-Deploy and publish the official Vangelroc website.
-
-### Scope
+**Scope:**
 
 - Configure production hosting.
 - Configure domain and DNS.
 - Configure HTTPS.
-- Implement production deployment.
+- Establish production deployment.
 - Establish backup procedures.
 - Establish website monitoring.
-- Verify all public pages.
-- Establish basic maintenance procedures.
+- Verify all approved public pages.
+- Establish maintenance procedures.
 - Publish the official website.
 
-### Deliverables
+**Deliverables:**
 
 - Production Vangelroc Website.
-- Deployment Configuration.
+- Production Deployment Configuration.
 - Domain and DNS Configuration.
 - HTTPS Configuration.
 - Backup Procedures.
 - Website Monitoring.
 - Website Release Report.
 
-### Acceptance Criteria
+**Website Acceptance Criteria:**
 
 - Website is publicly accessible.
-- Production configuration is verified.
 - All approved pages are operational.
-- Security and deployment requirements are satisfied.
-- Website documentation is complete.
+- Responsive layouts are verified.
+- Navigation and contact functionality work.
+- Production security is configured.
+- Website performance is validated.
+- Deployment documentation is complete.
 
-**Website stage completion:** End of Month 3.
+**Corporate website completion: End of Month 3.**
 
 ---
 
-# 8. Ashari Development Milestones
+# 4. Ashari Product Architecture
 
-**Duration:** 15 Months  
-**Budget:** $285,000 USD  
-**Start:** Month 4  
-**Deadline:** End of Month 18
+**Development Duration:** Months 4–18  
+**Development Budget:** $285,000 USD
 
-Ashari development is organized into four engineering tiers.
+Ashari will be developed through three primary architectural components and supporting engineering capabilities.
 
-Each tier represents a higher level of engineering capability and product maturity.
+## 4.1 Product-Level Structure
 
-## Tier Definitions
+```text
+vngroc-ashari/
+|
++-- pom.xml
+|
++-- vngroc-ashari-client/
+|
++-- vngroc-ashari-server/
+|
++-- vngroc-ashari-platform/
+|
++-- vngroc-ashari-testing/
+|
++-- vngroc-ashari-development/
+|
++-- vngroc-ashari-deployment/
+```
 
-| Tier | Name | Engineering Objective |
+The exact Maven structure may evolve as the architecture becomes more mature.
+
+The high-level architectural responsibilities must remain consistent even when individual packages or modules change.
+
+## 4.2 Ashari Client
+
+**Maven Aggregator:** `vngroc-ashari-client`
+
+The client contains the desktop application implementations for supported operating systems and processor architectures.
+
+### Target Platform Structure
+
+```text
+vngroc-ashari-client/
+|
++-- vngroc-ashari-client-windows/
+|   +-- vngroc-ashari-windows-arm64/
+|   +-- vngroc-ashari-windows-x64/
+|
++-- vngroc-ashari-client-macos/
+|   +-- vngroc-ashari-macos-arm64/
+|   +-- vngroc-ashari-macos-x64/
+|
++-- vngroc-ashari-client-linux/
+    +-- vngroc-ashari-linux-arm64/
+    +-- vngroc-ashari-linux-x64/
+```
+
+The actual supported combinations will depend on runtime and dependency compatibility verification.
+
+### Client Responsibilities
+
+The client is responsible for:
+
+- Desktop application bootstrap.
+- Application lifecycle.
+- User interface.
+- Application navigation.
+- Authentication interfaces.
+- Wallet interfaces.
+- Trading interfaces.
+- Market information interfaces.
+- Portfolio interfaces.
+- Client-side application services.
+- Wallet provider integration.
+- Backend communication.
+- Local application configuration.
+- Desktop diagnostics.
+- Platform-specific packaging.
+- Installation and distribution.
+
+### Client Architectural Capabilities
+
+The client architecture may contain:
+
+| Architectural Area | Responsibility |
+|---|---|
+| Client Foundation | Application bootstrap, lifecycle, configuration, and runtime. |
+| Client Application | Client-side workflows and application orchestration. |
+| Client Domain | Client-specific domain abstractions. |
+| Client Infrastructure | Client-side technical implementations. |
+| Client UI | Desktop interface, layouts, components, navigation, and themes. |
+| Client Wallet | Wallet connectivity and account interaction. |
+| Client Integration | Server, Solana, and external provider communication. |
+| Client Observability | Diagnostics, logging, and application monitoring. |
+| Client Deployment | Packaging, installers, updates, and distribution. |
+
+### User Interface Capabilities
+
+The application interface should support:
+
+- Main application shell.
+- Navigation and layouts.
+- Registration and login.
+- Dashboard.
+- User profile.
+- Wallet management.
+- Portfolio management.
+- Market overview.
+- Token discovery.
+- Trading terminal.
+- Swap execution.
+- Trading history.
+- Transaction history.
+- Notifications.
+- Application settings.
+
+---
+
+## 4.3 Ashari Server
+
+**Maven Aggregator:** `vngroc-ashari-server`  
+**Architecture Profile:** `vngroc-ashari-server-standard`
+
+The server is an independent backend application responsible for application APIs, business execution, data management, and product-specific services.
+
+### Server Architecture Structure
+
+```text
+vngroc-ashari-server/
+|
++-- vngroc-ashari-server-standard/
+    |
+    +-- Server Foundation
+    +-- Server Gateway
+    +-- Server Security
+    +-- Server User
+    +-- Server Finance
+    +-- Server Solana
+    +-- Server Market
+    +-- Server Trading
+    +-- Server DEX
+    +-- Server Portfolio
+    +-- Server Risk
+    +-- Server Notification
+    +-- Server Analytics
+    +-- Server Administration
+    +-- Server Compliance
+    +-- Server Billing
+    +-- Server Reporting
+    +-- Server Support
+```
+
+The names represent high-level component families rather than a requirement to create every family as an independent Maven module.
+
+### Server Responsibilities
+
+| Architectural Area | Responsibility |
+|---|---|
+| Server Foundation | Bootstrap, application lifecycle, runtime, configuration, and composition. |
+| Server Gateway | REST APIs, WebSocket APIs, validation, error handling, and API versioning. |
+| Server Security | Authentication, authorization, sessions, access control, and security auditing. |
+| Server User | Registration, profiles, preferences, credentials, and account management. |
+| Server Finance | Financial accounts, assets, balances, transactions, and financial records. |
+| Server Solana | Solana RPC, accounts, transactions, confirmations, and blockchain integration. |
+| Server Market | Token discovery, market prices, liquidity, trading pairs, and market information. |
+| Server Trading | Trading workflows, quotes, execution, swaps, routing, and transaction management. |
+| Server DEX | Decentralized exchange provider integrations. |
+| Server Portfolio | Asset holdings, allocation, valuation, and performance. |
+| Server Risk | Transaction risk, exposure, liquidity, and risk assessment. |
+| Server Notification | Email, in-app, and other notification capabilities. |
+| Server Analytics | Product and operational analytics. |
+| Server Administration | Administrative operations and configuration management. |
+| Server Compliance | Potential compliance and screening integrations, subject to applicable requirements. |
+| Server Billing | Potential billing and subscription capabilities. |
+| Server Reporting | Financial, transaction, and operational reporting. |
+| Server Support | Customer support and issue management. |
+
+These responsibilities define the intended backend capabilities.
+
+The actual implementation may combine related responsibilities where independent modules are not justified.
+
+---
+
+## 4.4 Ashari Platform
+
+**Maven Aggregator:** `vngroc-ashari-platform`
+
+The platform provides reusable technical capabilities consumed by the Ashari client, server, and other product components.
+
+The platform is not the Ashari server.
+
+It is an independent architectural component providing shared capabilities.
+
+### Platform Structure
+
+```text
+vngroc-ashari-platform/
+|
++-- ashari-platform-core/
+|
++-- ashari-platform-infrastructure/
+|
++-- ashari-platform-security/
+|
++-- ashari-platform-identity/
+|
++-- ashari-platform-tenancy/
+|
++-- ashari-platform-configuration/
+|
++-- ashari-platform-messaging/
+|
++-- ashari-platform-observability/
+|
++-- ashari-platform-integration/
+|
++-- ashari-platform-api/
+|
++-- ashari-platform-data/
+|
++-- ashari-platform-extension/
+|
++-- ashari-platform-automation/
+|
++-- ashari-platform-management/
+|
++-- ashari-platform-development/
+|
++-- ashari-platform-testing/
+```
+
+### Platform Responsibilities
+
+| Architectural Area | Responsibility |
+|---|---|
+| Platform Core | Shared abstractions and foundational capabilities. |
+| Platform Infrastructure | Technical infrastructure implementations. |
+| Platform Security | Reusable security capabilities. |
+| Platform Identity | Identity and principal management. |
+| Platform Tenancy | Tenant context and multi-tenant capabilities. |
+| Platform Configuration | Shared configuration management. |
+| Platform Messaging | Messaging contracts and capabilities. |
+| Platform Observability | Logging, metrics, tracing, and diagnostics. |
+| Platform Integration | External integration abstractions and adapters. |
+| Platform API | Shared API contracts and conventions. |
+| Platform Data | Shared data models and contracts. |
+| Platform Extension | Extension and plugin mechanisms. |
+| Platform Automation | Platform automation capabilities. |
+| Platform Management | Platform-level administration. |
+| Platform Development | Shared developer tooling. |
+| Platform Testing | Reusable testing capabilities. |
+
+---
+
+# 5. Ashari Platform Infrastructure
+
+**Parent Component:** `ashari-platform-infrastructure`
+
+Platform Infrastructure is the technical foundation of Ashari's platform.
+
+It provides reusable implementations for networking, persistence, security, storage, messaging, caching, observability, and other technical requirements.
+
+Its responsibilities must remain independent of Ashari-specific business logic.
+
+## 5.1 High-Level Infrastructure Architecture
+
+| Infrastructure Family | Primary Responsibility |
+|---|---|
+| Core Infrastructure | Foundational contracts, utilities, lifecycle, and runtime. |
+| Data Infrastructure | Data access, repositories, transactions, schemas, and migrations. |
+| Persistence Infrastructure | JDBC, jOOQ, PostgreSQL, and other persistence integrations. |
+| Database Infrastructure | Database providers, configuration, and management. |
+| Networking Infrastructure | HTTP, TCP, UDP, WebSocket, and connection management. |
+| HTTP Infrastructure | HTTP clients, servers, REST, filters, and interceptors. |
+| Serialization Infrastructure | JSON, binary, and other serialization formats. |
+| Messaging Infrastructure | Events, queues, streams, publishers, and consumers. |
+| Caching Infrastructure | Local and distributed caching. |
+| Storage Infrastructure | File, object, document, and archive storage. |
+| Security Infrastructure | Cryptography, encryption, signatures, secrets, and key management. |
+| Observability Infrastructure | Logging, metrics, tracing, health, monitoring, and alerting. |
+| Scheduling Infrastructure | Scheduled tasks, jobs, and execution management. |
+| Concurrency Infrastructure | Executors, asynchronous operations, and synchronization. |
+| Resilience Infrastructure | Retry, circuit breakers, timeouts, and rate limiting. |
+| Identity Infrastructure | Identity resolution and principal abstractions. |
+| Tenancy Infrastructure | Tenant context and tenant resolution. |
+| Validation Infrastructure | Validation contracts and adapters. |
+| Integration Infrastructure | External service integrations. |
+| Cloud Infrastructure | Cloud resource integrations. |
+| Backup Infrastructure | Backup and restoration capabilities. |
+
+## 5.2 Infrastructure Technology Direction
+
+Potential technologies include:
+
+| Area | Technologies |
+|---|---|
+| Application Runtime | Java, Spring Framework |
+| Build and Dependency Management | Maven |
+| Database | PostgreSQL |
+| Data Access | JDBC, jOOQ |
+| Database Migration | Flyway |
+| Networking | Netty |
+| HTTP | Spring Web, Jetty, or other appropriate implementations |
+| Messaging | In-memory messaging and future provider integrations |
+| Caching | Local caching and Redis where required |
+| Logging | SLF4J and Logback |
+| Metrics | Micrometer |
+| Observability | OpenTelemetry |
+| API Communication | HTTP, REST, WebSocket |
+
+These are technology options and architectural directions, not commitments to implement every listed technology.
+
+Technology selection must be based on actual runtime, performance, security, and operational requirements.
+
+---
+
+# 6. Engineering, Testing, and Deployment
+
+These capabilities support the complete Ashari product lifecycle.
+
+They are cross-cutting engineering responsibilities rather than additional business applications.
+
+## 6.1 Testing and Quality Assurance
+
+Testing must cover:
+
+- Unit testing.
+- Integration testing.
+- API contract testing.
+- Client/server communication testing.
+- Solana integration testing.
+- Wallet integration testing.
+- Transaction testing.
+- Trading workflow testing.
+- Database and persistence testing.
+- Security testing.
+- Performance testing.
+- Load testing where appropriate.
+- Regression testing.
+- Desktop compatibility testing.
+- Acceptance testing.
+
+## 6.2 Development Tooling
+
+Development capabilities may include:
+
+- Build automation.
+- Code generation.
+- Configuration validation.
+- Documentation generation.
+- Database migration tooling.
+- Developer diagnostics.
+- Development environment configuration.
+- Dependency management.
+- Code quality checks.
+
+## 6.3 Deployment and Distribution
+
+Deployment capabilities must support:
+
+- Server packaging.
+- Server deployment.
+- Environment configuration.
+- Desktop packaging.
+- Native installers.
+- Runtime packaging.
+- Release versioning.
+- Artifact generation.
+- Code signing where required.
+- Update distribution strategy.
+- Release verification.
+- Deployment monitoring.
+
+---
+
+# 7. Multi-Platform Development Strategy
+
+Ashari is designed as a multi-platform desktop application.
+
+## 7.1 Target Platforms
+
+| Operating System | Architecture | Priority |
 |---|---|---|
-| T1 | Foundation | Establish the product, architecture, and engineering foundations. |
-| T2 | Core Platform | Implement the client/server platform and essential blockchain infrastructure. |
-| T3 | Product Capabilities | Implement trading, financial features, and complete application experiences. |
-| T4 | Production Engineering | Validate, harden, distribute, and release production-grade Ashari. |
+| Windows | x64 | Primary |
+| Windows | ARM64 | Subject to compatibility verification |
+| macOS | ARM64 | Primary |
+| macOS | x64 | Secondary |
+| Linux | x64 | Primary |
+| Linux | ARM64 | Future compatibility target |
 
-A tier is not merely a collection of folders, modules, or architectural documents.
+## 7.2 Compatibility Requirements
 
-Each tier must produce measurable engineering outcomes and verified deliverables.
+The project must establish:
+
+- Platform-independent application logic.
+- Platform-independent domain models.
+- Reusable application services.
+- Consistent presentation architecture.
+- Platform-specific runtime configurations.
+- Platform-specific packaging.
+- Platform-specific installation procedures.
+- Platform compatibility testing.
+- Operating-system-specific adapters where required.
+
+The project will prioritize 64-bit desktop environments.
+
+32-bit compatibility is not included as a guaranteed production deliverable.
+
+Each operating system and architecture combination must be verified independently.
+
+A successful Windows build does not automatically establish macOS or Linux compatibility.
 
 ---
 
-# TIER 1 — FOUNDATION
+# 8. Development Tiers and Milestones
+
+**Ashari Development Duration:** 15 Months  
+**Ashari Development Budget:** $285,000 USD
+
+The development program uses four engineering tiers.
+
+Each tier represents a higher level of product and architectural maturity.
+
+| Tier | Name | Primary Objective |
+|---|---|---|
+| T1 | Foundation | Establish product requirements, architecture, and initial application foundations. |
+| T2 | Platform Foundation | Establish reusable platform infrastructure and core server capabilities. |
+| T3 | Product Capabilities | Implement the functional client and backend trading application. |
+| T4 | Production Engineering | Validate, secure, optimize, distribute, and release Ashari. |
+
+A tier is not a collection of required Maven packages.
+
+Its completion is determined by measurable engineering outcomes and acceptance criteria.
+
+---
+
+# 9. TIER 1 — FOUNDATION
 
 **Schedule:** Months 4–6  
-**Budget:** $60,000  
-**Objective:** Establish the technical and architectural foundations of Ashari.
+**Budget:** $45,000 USD  
+**Milestone Prefix:** `ashari-t1`
 
-Tier 1 establishes the foundations necessary to develop both the desktop client and the independent platform server.
+## ashari-t1-001 — Product Architecture and Engineering Foundation
 
-## ashari-t1-001 — Product Requirements and Engineering Architecture
-
-**Schedule:** Month 4  
-**Budget:** $12,000  
-**Category:** Product Engineering and Architecture  
-**Status:** PROPOSED
-
-### Objective
-
-Establish the product requirements and technical architecture governing Ashari.
+**Objective:** Establish the product requirements, architectural boundaries, and engineering direction.
 
 ### Scope
 
-- Define Ashari product vision.
+- Define Ashari product requirements.
 - Establish functional requirements.
 - Establish non-functional requirements.
-- Define intended users.
-- Define supported desktop platforms.
-- Establish client/server responsibilities.
-- Define application boundaries.
-- Establish architectural principles.
-- Define module responsibilities.
-- Establish dependency boundaries.
-- Establish architecture decision records.
-- Define security and reliability requirements.
-- Establish the initial product roadmap.
+- Define client responsibilities.
+- Define server responsibilities.
+- Define platform responsibilities.
+- Establish the high-level architecture.
+- Define dependency boundaries.
+- Establish security requirements.
+- Establish multi-platform requirements.
+- Establish architectural decision records.
+- Establish engineering governance.
+- Establish the initial implementation roadmap.
 
 ### Deliverables
 
@@ -526,239 +747,212 @@ Establish the product requirements and technical architecture governing Ashari.
 - Software Architecture Document.
 - Client Architecture Specification.
 - Server Architecture Specification.
-- Module Responsibility Specification.
+- Platform Architecture Specification.
 - Architecture Decision Records.
+- Dependency Boundary Specification.
 - Platform Compatibility Strategy.
 - Initial Risk Register.
 
 ### Acceptance Criteria
 
 - Product requirements are documented.
-- Client/server boundaries are established.
-- Platform targets are defined.
+- Three primary architectural components are established.
+- Responsibilities are clearly defined.
 - Major architectural decisions are recorded.
 - Initial engineering scope is approved.
 
-## ashari-t1-002 — Multi-Platform Desktop Foundation
+## ashari-t1-002 — Initial Client, Server, and Platform Foundations
 
-**Schedule:** Months 4–5  
-**Budget:** $18,000  
-**Category:** Desktop Application Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Establish the executable desktop application foundation for Windows, macOS, and Linux.
+**Objective:** Establish executable foundations for the three primary architectural components.
 
 ### Scope
 
-- Establish Java application bootstrap.
+**Client:**
+
+- Establish desktop application bootstrap.
 - Integrate JavaFX.
-- Integrate Spring where appropriate.
-- Establish application lifecycle management.
-- Establish dependency injection.
-- Implement primary application window.
+- Establish application lifecycle.
+- Establish initial application window.
 - Establish application navigation.
-- Implement initial layouts.
-- Establish platform abstraction boundaries.
-- Configure platform-specific runtime requirements.
+- Establish initial UI architecture.
 - Establish application configuration.
-- Establish logging and exception handling.
-- Establish platform-independent application services.
 
-### Deliverables
-
-- Executable Ashari Desktop Foundation.
-- JavaFX Application Bootstrap.
-- Spring Integration.
-- Application Lifecycle Management.
-- Initial Desktop Interface.
-- Application Configuration.
-- Platform Compatibility Foundation.
-- Build Configuration.
-
-### Acceptance Criteria
-
-- Desktop application launches successfully.
-- Application services initialize correctly.
-- Application lifecycle works correctly.
-- Windows development build is verified.
-- macOS and Linux build compatibility is demonstrated through the agreed development environments.
-
-## ashari-t1-003 — Server Foundation and API Architecture
-
-**Schedule:** Months 5–6  
-**Budget:** $15,000  
-**Category:** Backend Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Establish the independent Ashari server application and its communication architecture.
-
-### Scope
+**Server:**
 
 - Establish server bootstrap.
-- Establish Spring application configuration.
-- Implement initial API gateway.
-- Establish API versioning conventions.
-- Define request and response contracts.
-- Establish error response models.
-- Implement request validation.
-- Establish correlation identifiers.
-- Implement health endpoints.
-- Establish client/server communication.
-- Define authentication integration boundaries.
-- Establish service responsibilities.
-- Define API documentation standards.
+- Establish server application runtime.
+- Establish initial API architecture.
+- Establish request and response contracts.
+- Establish error handling.
+- Establish health endpoints.
+- Establish initial client/server communication.
+
+**Platform:**
+
+- Establish platform core.
+- Establish initial infrastructure boundaries.
+- Establish shared configuration.
+- Establish logging foundations.
+- Establish runtime and lifecycle foundations.
+- Establish initial persistence and networking direction.
 
 ### Deliverables
 
-- Ashari Server Foundation.
-- Server Bootstrap.
-- API Gateway Foundation.
-- API Contract Specification.
-- Request and Response Models.
-- Error Handling Foundation.
-- Health Endpoints.
-- Client/Server Integration Specification.
+- Executable Desktop Foundation.
+- Server Foundation.
+- Platform Foundation.
+- Initial Client/Server Communication.
+- Initial Build Configuration.
+- Initial Engineering Documentation.
 
 ### Acceptance Criteria
 
+- Desktop application launches.
 - Server starts successfully.
-- API endpoints are accessible.
-- API contracts are documented.
-- Client can communicate with the server.
-- Errors and invalid requests are handled consistently.
+- Platform components can be integrated.
+- Client/server communication is demonstrated.
+- Initial builds are reproducible.
 
-## ashari-t1-004 — Shared Infrastructure and Development Automation
+## ashari-t1-003 — Engineering Environment and Development Automation
 
-**Schedule:** Months 5–6  
-**Budget:** $15,000  
-**Category:** Engineering Infrastructure  
-**Status:** PROPOSED
-
-### Objective
-
-Establish the shared engineering infrastructure required for consistent client and server development.
+**Objective:** Establish the development environment required for continued engineering.
 
 ### Scope
 
-- Establish Maven project configuration.
-- Establish shared components.
-- Implement common models.
-- Establish configuration conventions.
-- Implement logging infrastructure.
-- Establish environment configuration.
-- Configure development profiles.
-- Establish Git conventions.
-- Configure build automation.
-- Establish CI pipelines.
-- Implement code quality checks.
+- Establish Maven project management.
+- Establish repository conventions.
+- Establish development configuration.
+- Establish environment profiles.
 - Establish dependency management.
-- Establish development documentation.
-- Define secrets management procedures.
+- Establish build automation.
+- Establish CI foundations.
+- Establish initial testing infrastructure.
+- Establish code quality checks.
+- Establish secrets management procedures.
 
 ### Deliverables
 
-- Shared Engineering Components.
-- Maven Build Infrastructure.
+- Engineering Environment.
+- Maven Build Foundation.
 - Development Configuration.
 - CI Foundation.
-- Git Configuration.
-- Logging Foundation.
-- Environment Configuration Guide.
+- Testing Foundation.
 - Developer Setup Documentation.
 
 ### Acceptance Criteria
 
-- Client and server can be built reproducibly.
-- Shared components are independently testable.
-- Development configuration is documented.
+- Client and server builds are reproducible.
+- Shared components are testable.
+- Development procedures are documented.
 - Automated build processes work.
-- Sensitive configuration is not committed to source control.
+- Secrets are not committed to source control.
 
-**Tier 1 completion:** End of Month 6.
+**Tier 1 Completion:** End of Month 6.
 
 ---
 
-# TIER 2 — CORE PLATFORM
+# 10. TIER 2 — PLATFORM FOUNDATION
 
-**Schedule:** Months 7–10  
-**Budget:** $75,000  
-**Objective:** Implement the essential backend, data, security, and blockchain infrastructure.
+**Schedule:** Months 7–9  
+**Budget:** $70,000 USD  
+**Milestone Prefix:** `ashari-t2`
 
-## ashari-t2-001 — Server Platform and Data Infrastructure
+## ashari-t2-001 — Ashari Platform and Infrastructure Development
 
-**Schedule:** Months 7–8  
-**Budget:** $20,000  
-**Category:** Backend and Data Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Develop the primary server-side platform infrastructure.
+**Objective:** Establish the reusable technical infrastructure supporting the client and server.
 
 ### Scope
 
-- Implement application services.
-- Establish domain services.
-- Implement persistence architecture.
-- Configure database connections.
-- Implement database migrations.
-- Establish repository abstractions.
-- Implement transaction management.
-- Establish user infrastructure.
-- Implement data validation.
-- Establish backup procedures.
-- Implement database security.
-- Establish server configuration management.
-- Implement platform health monitoring.
+- Develop platform core capabilities.
+- Establish infrastructure architecture.
+- Implement configuration management.
+- Establish data access architecture.
+- Implement persistence integration.
+- Establish database integration.
+- Implement database migration capabilities.
+- Establish networking infrastructure.
+- Implement HTTP communication capabilities.
+- Establish serialization capabilities.
+- Implement logging and observability foundations.
+- Establish security infrastructure.
+- Establish reusable integration boundaries.
+- Establish appropriate caching and resilience capabilities.
 
 ### Deliverables
 
-- Server Application Services.
-- Domain Infrastructure.
-- Database Architecture.
-- Database Schema.
-- Database Migration Scripts.
-- Persistence Components.
-- User Infrastructure Foundation.
-- Backup and Recovery Specification.
+- Ashari Platform Foundation.
+- Platform Infrastructure Foundation.
+- Data and Persistence Infrastructure.
+- Database Integration.
+- Networking and HTTP Infrastructure.
+- Security Foundation.
+- Configuration Management.
+- Observability Foundation.
+- Infrastructure Documentation.
 
 ### Acceptance Criteria
 
-- Database integration works.
-- Migrations execute successfully.
-- Persistence operations are tested.
-- Data integrity requirements are enforced.
-- Server-side services are independently testable.
+- Platform capabilities can be consumed by the server.
+- Persistence integration works.
+- Database migrations are verified.
+- Networking and HTTP capabilities are functional.
+- Security foundations are established.
+- Shared infrastructure is independently testable.
 
-## ashari-t2-002 — Solana Integration and RPC Infrastructure
+## ashari-t2-002 — Server Platform and Application Foundations
 
-**Schedule:** Months 7–8  
-**Budget:** $20,000  
-**Category:** Blockchain Engineering  
-**Status:** PROPOSED
+**Objective:** Develop the primary server-side capabilities required by Ashari.
 
-### Objective
+### Scope
 
-Implement the Solana integration infrastructure required by Ashari.
+- Develop server application architecture.
+- Establish API gateway capabilities.
+- Establish server domain boundaries.
+- Implement application service foundations.
+- Establish user infrastructure.
+- Establish finance foundations.
+- Establish authentication integration boundaries.
+- Implement data persistence workflows.
+- Establish server configuration management.
+- Establish operational health capabilities.
+- Establish external integration boundaries.
+
+### Deliverables
+
+- Ashari Server Foundation.
+- API Gateway.
+- Application Service Foundation.
+- Domain Architecture.
+- User Infrastructure Foundation.
+- Finance Infrastructure Foundation.
+- Persistence Integration.
+- Server Integration Documentation.
+
+### Acceptance Criteria
+
+- Server APIs operate correctly.
+- Application services can execute.
+- Data persistence works.
+- User and finance foundations are testable.
+- Client/server contracts are documented.
+
+## ashari-t2-003 — Solana and Blockchain Infrastructure
+
+**Objective:** Establish the Solana integration capabilities required for the trading application.
 
 ### Scope
 
 - Establish Solana integration architecture.
-- Implement JSON-RPC communication.
-- Implement HTTP transport.
-- Implement RPC request and response models.
+- Implement RPC communication.
+- Establish HTTP transport.
 - Implement account retrieval.
 - Implement SOL balance retrieval.
-- Implement blockhash retrieval.
-- Implement transaction-related RPC methods.
-- Implement transaction status retrieval.
-- Implement confirmation tracking.
+- Implement token account retrieval where required.
+- Establish blockhash retrieval.
+- Implement transaction information retrieval.
+- Establish confirmation tracking.
 - Implement RPC error handling.
-- Implement configurable RPC providers.
+- Establish configurable RPC providers.
 - Implement timeout and failure handling.
 - Establish Devnet testing.
 - Prepare Mainnet configuration.
@@ -766,164 +960,108 @@ Implement the Solana integration infrastructure required by Ashari.
 ### Deliverables
 
 - Solana Integration Architecture.
-- Solana RPC Client.
-- RPC Transport Infrastructure.
-- RPC Method Implementations.
-- Account Information Components.
-- Transaction Information Components.
+- Solana RPC Foundation.
+- Account Retrieval.
+- Balance Retrieval.
+- Transaction Information Integration.
+- Confirmation Tracking.
 - RPC Error Handling.
 - Devnet Integration Tests.
-- RPC Documentation.
+- Solana Integration Documentation.
 
 ### Acceptance Criteria
 
 - Solana Devnet connectivity works.
 - Account information can be retrieved.
 - SOL balances can be retrieved.
-- Blockhash retrieval works.
+- Required RPC operations work.
 - RPC failures are handled appropriately.
 - Integration tests pass.
 
-## ashari-t2-003 — Wallet Connectivity and Account Management
+**Tier 2 Completion:** End of Month 9.
 
-**Schedule:** Months 8–9  
-**Budget:** $15,000  
-**Category:** Wallet Infrastructure  
-**Status:** PROPOSED
+---
 
-### Objective
+# 11. TIER 3 — PRODUCT CAPABILITIES
 
-Implement secure wallet connectivity and wallet account management.
+**Schedule:** Months 9–14  
+**Budget:** $100,000 USD  
+**Milestone Prefix:** `ashari-t3`
+
+## ashari-t3-001 — Wallet and Transaction Capabilities
+
+**Objective:** Establish wallet connectivity and the transaction lifecycle.
 
 ### Scope
 
-- Establish wallet integration architecture.
+- Implement wallet integration architecture.
 - Implement wallet connection workflows.
 - Implement wallet disconnection.
 - Retrieve public wallet addresses.
-- Implement account information retrieval.
-- Implement balance synchronization.
-- Implement wallet connection state management.
-- Handle wallet authorization failures.
-- Handle wallet switching.
-- Validate wallet addresses.
-- Establish supported wallet compatibility.
-- Implement wallet integration testing.
+- Implement wallet account information.
+- Implement wallet state management.
+- Establish transaction construction.
+- Implement transaction serialization.
+- Establish transaction signing integration.
+- Implement transaction submission.
+- Implement signature tracking.
+- Implement confirmation tracking.
+- Implement transaction validation.
+- Establish safe retry policies.
+- Implement transaction failure handling.
 
 ### Deliverables
 
-- Wallet Integration Architecture.
-- Wallet Connectivity Components.
-- Wallet Account Models.
-- Wallet State Management.
-- Wallet Validation.
-- Wallet Integration Tests.
-- Wallet Security Documentation.
+- Wallet Integration.
+- Wallet Account Management.
+- Transaction Architecture.
+- Transaction Construction.
+- Transaction Submission.
+- Transaction Confirmation.
+- Transaction Lifecycle Management.
+- Wallet and Transaction Integration Tests.
 
 ### Acceptance Criteria
 
 - Supported wallets can connect.
 - Wallet addresses are validated.
-- Account information is retrieved correctly.
-- Wallet disconnection works.
-- Unauthorized operations are rejected.
-
-**Security requirement:** Ashari must not request or collect users' seed phrases or private keys through ordinary wallet connectivity. Transaction authorization must remain under the user's control.
-
-## ashari-t2-004 — Blockchain Transaction Infrastructure
-
-**Schedule:** Months 9–10  
-**Budget:** $20,000  
-**Category:** Blockchain Transaction Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Implement the transaction infrastructure required to construct, authorize, submit, track, and verify Solana transactions.
-
-### Scope
-
-- Implement transaction construction.
-- Implement transaction serialization.
-- Implement transaction validation.
-- Establish signing integration.
-- Implement transaction submission.
-- Implement signature tracking.
-- Implement confirmation tracking.
-- Implement transaction simulation.
-- Handle expired blockhashes.
-- Implement transaction failure handling.
-- Establish safe retry policies.
-- Prevent unintended duplicate submissions.
-- Implement transaction lifecycle management.
-- Implement transaction verification.
-
-### Deliverables
-
-- Transaction Architecture.
-- Transaction Models.
-- Transaction Construction.
-- Transaction Submission.
-- Transaction Confirmation.
-- Transaction Status Management.
-- Transaction Error Handling.
-- Transaction Integration Tests.
-
-### Acceptance Criteria
-
-- Transactions can be constructed correctly.
-- Signing authorization works.
-- Transactions can be submitted to Devnet.
+- Wallet accounts can be retrieved.
+- Transactions can be constructed.
+- User authorization is required.
 - Transaction signatures can be tracked.
 - Confirmation results can be verified.
-- Failure scenarios are handled correctly.
 
-**Tier 2 completion:** End of Month 10.
+**Security Requirement:** Ashari must not request or collect users' seed phrases or private keys through ordinary wallet connectivity. Transaction authorization must remain under the user's control.
 
----
+## ashari-t3-002 — Market Data and Token Discovery
 
-# TIER 3 — PRODUCT CAPABILITIES
-
-**Schedule:** Months 10–14  
-**Budget:** $85,000  
-**Objective:** Implement the primary trading, financial, and desktop application capabilities.
-
-## ashari-t3-001 — Market Data and Token Discovery
-
-**Schedule:** Months 10–11  
-**Budget:** $18,000  
-**Category:** Market Data Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Implement the market information infrastructure required for cryptocurrency discovery and trading.
+**Objective:** Implement the market information capabilities required for cryptocurrency discovery and trading.
 
 ### Scope
 
 - Implement token discovery.
 - Retrieve token metadata.
 - Implement token search.
-- Retrieve token prices.
+- Retrieve market prices.
 - Implement trading pair information.
 - Retrieve liquidity information.
 - Retrieve trading volume.
-- Implement historical price retrieval.
-- Establish market data providers.
-- Validate external market data.
+- Establish historical market data retrieval.
+- Integrate appropriate market data providers.
+- Establish market data validation.
 - Implement stale data detection.
-- Establish market data caching.
+- Establish appropriate caching.
 - Handle unavailable data sources.
 
 ### Deliverables
 
 - Market Data Architecture.
-- Token Discovery Components.
-- Token Metadata Models.
-- Price Retrieval Components.
-- Trading Pair Models.
-- Market Data Integrations.
-- Data Validation Components.
+- Token Discovery.
+- Token Metadata.
+- Market Price Retrieval.
+- Trading Pair Information.
+- Liquidity and Volume Information.
+- Market Data Integration.
 - Market Data Tests.
 
 ### Acceptance Criteria
@@ -931,19 +1069,12 @@ Implement the market information infrastructure required for cryptocurrency disc
 - Supported tokens can be discovered.
 - Token information is validated.
 - Market information can be retrieved.
-- Stale data is identified.
-- External data failures are handled.
+- Stale information is identified.
+- External provider failures are handled.
 
-## ashari-t3-002 — Trading and Swap Execution Engine
+## ashari-t3-003 — Trading and DEX Integration
 
-**Schedule:** Months 11–13  
-**Budget:** $30,000  
-**Category:** Trading Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Implement Ashari's core cryptocurrency trading and swap functionality.
+**Objective:** Implement Ashari's primary cryptocurrency trading and swap capabilities.
 
 ### Scope
 
@@ -951,27 +1082,37 @@ Implement Ashari's core cryptocurrency trading and swap functionality.
 - Implement token selection.
 - Implement trading pair selection.
 - Implement swap quote retrieval.
-- Implement route evaluation.
+- Establish route evaluation.
 - Calculate input and output amounts.
 - Implement slippage configuration.
 - Calculate price impact.
 - Estimate transaction fees.
-- Implement swap transaction construction.
+- Implement transaction construction for swaps.
 - Implement transaction authorization.
 - Implement swap execution.
 - Implement swap confirmation.
 - Implement trade result verification.
-- Handle failed transactions.
-- Integrate approved decentralized exchange infrastructure.
+- Integrate selected decentralized exchange infrastructure.
+- Handle failed trading operations.
+
+### Potential DEX Integrations
+
+- Jupiter.
+- Raydium.
+- Orca.
+- Other appropriate Solana decentralized exchange providers.
+
+These are potential integrations, not mandatory dependencies.
 
 ### Deliverables
 
-- Trading Engine Architecture.
-- Swap Models.
-- Quote Retrieval Components.
+- Trading Engine.
+- Trading Application Services.
+- Swap Quote Integration.
 - Route Evaluation.
-- Trading Calculation Components.
-- Swap Execution Components.
+- Trading Calculations.
+- DEX Integration.
+- Swap Execution.
 - Trading Transaction Workflows.
 - Trading Integration Tests.
 
@@ -979,41 +1120,34 @@ Implement Ashari's core cryptocurrency trading and swap functionality.
 
 - Valid swap quotes can be retrieved.
 - Trading parameters are validated.
-- Transactions are constructed correctly.
+- Transaction construction works.
 - User authorization is required.
-- Successful swaps are verified.
-- Failed swaps are handled appropriately.
+- Successful swaps can be verified.
+- Failed transactions are handled appropriately.
 - Fees, slippage, and price impact are communicated clearly.
 
-## ashari-t3-003 — Portfolio and Asset Management
+## ashari-t3-004 — Portfolio and Financial Capabilities
 
-**Schedule:** Months 12–13  
-**Budget:** $12,000  
-**Category:** Financial Application Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Implement portfolio management and asset tracking.
+**Objective:** Implement asset management and portfolio functionality.
 
 ### Scope
 
-- Implement portfolio account management.
-- Retrieve token balances.
+- Implement wallet asset retrieval.
 - Implement asset holdings.
+- Establish portfolio accounts.
+- Implement token balance retrieval.
 - Calculate portfolio valuation.
 - Implement asset allocation.
-- Implement transaction history.
+- Establish transaction history.
 - Implement portfolio refresh.
-- Calculate portfolio performance where supported.
+- Implement portfolio performance where supported.
 - Establish valuation validation.
 - Handle unavailable asset prices.
 
 ### Deliverables
 
-- Portfolio Architecture.
-- Portfolio Models.
-- Asset Management Components.
+- Portfolio Management.
+- Asset Management.
 - Portfolio Valuation.
 - Token Holdings.
 - Transaction History.
@@ -1022,21 +1156,14 @@ Implement portfolio management and asset tracking.
 ### Acceptance Criteria
 
 - Supported wallet assets can be retrieved.
-- Asset balances are accurate against their source.
+- Asset balances are accurate against their sources.
 - Portfolio valuation uses validated pricing.
 - Transaction history is traceable.
 - Unavailable pricing is communicated appropriately.
 
-## ashari-t3-004 — Complete Desktop Application Interface
+## ashari-t3-005 — Complete Desktop Application Experience
 
-**Schedule:** Months 10–14  
-**Budget:** $25,000  
-**Category:** Desktop UI Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Develop the primary user-facing Ashari desktop experience.
+**Objective:** Implement the primary user-facing Ashari desktop experience.
 
 ### Scope
 
@@ -1047,58 +1174,54 @@ Develop the primary user-facing Ashari desktop experience.
 - Implement portfolio interface.
 - Implement token discovery interface.
 - Implement market information interface.
-- Implement trading interface.
+- Implement trading terminal.
 - Implement swap interface.
 - Implement transaction history.
+- Implement user profile.
 - Implement application settings.
 - Implement notifications.
-- Implement loading and error states.
-- Establish accessibility standards.
-- Verify layouts across supported desktop platforms.
+- Establish loading and error states.
+- Establish accessibility requirements.
+- Integrate client/server workflows.
+- Verify supported desktop environments.
 
 ### Deliverables
 
-- Ashari Design System.
-- Desktop Application Layout.
-- Trading Dashboard.
+- Ashari Desktop Application.
+- Design System.
+- Main Application Shell.
+- Dashboard.
 - Wallet Interface.
 - Portfolio Interface.
-- Market Data Interface.
-- Swap Interface.
+- Market Interface.
+- Trading Interface.
 - Transaction History.
-- Application Settings.
+- Settings and Profile.
 - Reusable UI Components.
-- Desktop UI Verification Report.
+- Client/Server Integration Report.
 
 ### Acceptance Criteria
 
-- All primary screens are functional.
+- Primary screens are functional.
 - Client/server integration works.
 - User actions provide appropriate feedback.
-- Trading information is displayed clearly.
-- Layouts are verified on supported operating systems.
+- Trading information is clearly displayed.
 - Critical application workflows are usable.
+- Supported desktop environments are verified.
 
-**Tier 3 completion:** End of Month 14.
+**Tier 3 Completion:** End of Month 14.
 
 ---
 
-# TIER 4 — PRODUCTION ENGINEERING
+# 12. TIER 4 — PRODUCTION ENGINEERING
 
 **Schedule:** Months 14–18  
-**Budget:** $65,000  
-**Objective:** Harden Ashari, validate its functionality, establish multi-platform distribution, and prepare the application for production release.
+**Budget:** $70,000 USD  
+**Milestone Prefix:** `ashari-t4`
 
 ## ashari-t4-001 — Authentication and Application Security
 
-**Schedule:** Months 14–15  
-**Budget:** $15,000  
-**Category:** Security Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Establish and validate the security architecture protecting Ashari users and application operations.
+**Objective:** Establish and validate the security architecture protecting Ashari users and application operations.
 
 ### Scope
 
@@ -1109,7 +1232,6 @@ Establish and validate the security architecture protecting Ashari users and app
 - Protect sensitive user information.
 - Establish secure configuration.
 - Implement secure API communication.
-- Validate incoming requests.
 - Establish access control.
 - Implement security event recording.
 - Establish secure logging.
@@ -1120,8 +1242,8 @@ Establish and validate the security architecture protecting Ashari users and app
 ### Deliverables
 
 - Security Architecture.
-- Authentication Components.
-- Authorization Components.
+- Authentication Capabilities.
+- Authorization Capabilities.
 - Session Management.
 - Secure Configuration.
 - Threat Model.
@@ -1130,7 +1252,7 @@ Establish and validate the security architecture protecting Ashari users and app
 
 ### Acceptance Criteria
 
-- Authentication workflows work correctly.
+- Authentication workflows operate correctly.
 - Unauthorized access is prevented.
 - Sensitive information is protected.
 - Security events are traceable.
@@ -1139,27 +1261,20 @@ Establish and validate the security architecture protecting Ashari users and app
 
 ## ashari-t4-002 — Quality Assurance and Automated Testing
 
-**Schedule:** Months 14–16  
-**Budget:** $15,000  
-**Category:** Quality Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Establish comprehensive quality verification for the Ashari client and server.
+**Objective:** Verify the functionality and reliability of the Ashari client, server, and platform.
 
 ### Scope
 
 - Implement unit testing.
 - Implement integration testing.
-- Implement client/server communication tests.
-- Implement Solana integration tests.
-- Implement wallet integration tests.
-- Implement transaction tests.
-- Implement trading workflow tests.
-- Implement persistence tests.
-- Implement UI tests.
-- Implement security tests.
+- Implement client/server communication testing.
+- Implement Solana integration testing.
+- Implement wallet integration testing.
+- Implement transaction testing.
+- Implement trading workflow testing.
+- Implement persistence testing.
+- Implement UI testing.
+- Implement security testing.
 - Implement regression testing.
 - Implement failure scenario testing.
 - Establish test coverage reporting.
@@ -1168,13 +1283,12 @@ Establish comprehensive quality verification for the Ashari client and server.
 ### Deliverables
 
 - Testing Strategy.
-- Unit Test Suite.
-- Integration Test Suite.
-- Client/Server Test Suite.
-- Trading Workflow Tests.
-- Security Test Suite.
-- Regression Test Suite.
-- Test Coverage Reports.
+- Automated Test Suites.
+- Integration Test Reports.
+- Client/Server Test Reports.
+- Trading Workflow Test Reports.
+- Security Test Reports.
+- Regression Test Reports.
 - Quality Assurance Report.
 
 ### Acceptance Criteria
@@ -1188,32 +1302,25 @@ Establish comprehensive quality verification for the Ashari client and server.
 
 ## ashari-t4-003 — Performance, Reliability, and Observability
 
-**Schedule:** Months 15–17  
-**Budget:** $12,000  
-**Category:** Reliability and Operations Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Ensure Ashari is stable, responsive, observable, and maintainable under expected operating conditions.
+**Objective:** Ensure Ashari is stable, responsive, observable, and maintainable under expected operating conditions.
 
 ### Scope
 
 - Establish performance requirements.
 - Optimize application startup.
-- Optimize database operations.
-- Implement connection management.
-- Establish appropriate caching.
+- Evaluate database performance.
+- Establish connection management.
+- Implement appropriate caching.
 - Implement network timeout handling.
 - Establish safe retry policies.
-- Optimize memory consumption.
+- Evaluate memory consumption.
 - Evaluate CPU utilization.
 - Implement graceful degradation.
 - Establish structured logging.
 - Implement correlation identifiers.
-- Implement health monitoring.
-- Establish operational metrics.
-- Implement diagnostic reporting.
+- Establish health monitoring.
+- Implement operational metrics.
+- Establish diagnostic reporting.
 - Establish incident investigation procedures.
 
 ### Deliverables
@@ -1222,10 +1329,10 @@ Ensure Ashari is stable, responsive, observable, and maintainable under expected
 - Performance Test Suite.
 - Reliability Architecture.
 - Connection Management.
-- Caching Components.
+- Caching Capabilities.
 - Structured Logging.
 - Operational Metrics.
-- Diagnostic Components.
+- Diagnostic Capabilities.
 - Performance Benchmark Report.
 - Reliability Assessment Report.
 
@@ -1240,14 +1347,7 @@ Ensure Ashari is stable, responsive, observable, and maintainable under expected
 
 ## ashari-t4-004 — Multi-Platform Packaging and Distribution
 
-**Schedule:** Months 15–17  
-**Budget:** $13,000  
-**Category:** Release Engineering  
-**Status:** PROPOSED
-
-### Objective
-
-Establish production build and distribution procedures for supported Ashari desktop platforms.
+**Objective:** Establish production build and distribution procedures for supported Ashari desktop platforms.
 
 ### Scope
 
@@ -1280,21 +1380,14 @@ Establish production build and distribution procedures for supported Ashari desk
 
 - Supported platform builds are reproducible.
 - Installation packages are generated.
-- Application launches outside development environments.
+- Applications launch outside development environments.
 - Platform-specific compatibility is verified.
 - Release artifacts can be validated.
 - Installation documentation is complete.
 
 ## ashari-t4-005 — Production Readiness and Initial Release
 
-**Schedule:** Months 17–18  
-**Budget:** $10,000  
-**Category:** Production Engineering and Product Release  
-**Status:** PROPOSED
-
-### Objective
-
-Complete the production-readiness process and release the initial production-grade version of Ashari.
+**Objective:** Complete production-readiness verification and release the initial production-grade Ashari application.
 
 ### Scope
 
@@ -1308,7 +1401,7 @@ Complete the production-readiness process and release the initial production-gra
 - Verify production configuration.
 - Verify database integrity.
 - Verify server deployment.
-- Verify supported desktop distributions.
+- Verify desktop distributions.
 - Establish incident response procedures.
 - Complete technical documentation.
 - Complete user documentation.
@@ -1343,107 +1436,268 @@ Complete the production-readiness process and release the initial production-gra
 - Release documentation is complete.
 - Remaining risks are documented and accepted.
 
-**Tier 4 completion:** End of Month 18.
+**Tier 4 Completion:** End of Month 18.
 
-**Ashari initial production-grade release deadline:** End of Month 18.
-
----
-
-# 9. Complete Milestone Register
-
-The following table provides the complete milestone inventory.
-
-| Milestone ID   | Milestone | Budget |
-|----------------|---|---:|
-| vngroc-web-001 | Corporate Identity and Website Requirements | $8,000 |
-| vngroc-web-002 | Website Development and Integration | $17,000 |
-| vngroc-web-003 | Website Deployment and Public Release | $10,000 |
-| ashari-t1-001  | Product Requirements and Engineering Architecture | $12,000 |
-| ashari-t1-002  | Multi-Platform Desktop Foundation | $18,000 |
-| ashari-t1-003  | Server Foundation and API Architecture | $15,000 |
-| ashari-t1-004  | Shared Infrastructure and Development Automation | $15,000 |
-| ashari-t2-001  | Server Platform and Data Infrastructure | $20,000 |
-| ashari-t2-002  | Solana Integration and RPC Infrastructure | $20,000 |
-| ashari-t2-003  | Wallet Connectivity and Account Management | $15,000 |
-| ashari-t2-004  | Blockchain Transaction Infrastructure | $20,000 |
-| ashari-t3-001  | Market Data and Token Discovery | $18,000 |
-| ashari-t3-002  | Trading and Swap Execution Engine | $30,000 |
-| ashari-t3-003  | Portfolio and Asset Management | $12,000 |
-| ashari-t3-004  | Complete Desktop Application Interface | $25,000 |
-| ashari-t4-001  | Authentication and Application Security | $15,000 |
-| ashari-t4-002  | Quality Assurance and Automated Testing | $15,000 |
-| ashari-t4-003  | Performance, Reliability, and Observability | $12,000 |
-| ashari-t4-004  | Multi-Platform Packaging and Distribution | $13,000 |
-| ashari-t4-005  | Production Readiness and Initial Release | $10,000 |
-|                | **Total Development Allocation** | **$320,000** |
-
-The $320,000 development allocation consists of:
-
-- $35,000 for Vangelroc website development.
-- $285,000 for Ashari development.
-
-An additional $30,000 is maintained as the contingency reserve.
+**Initial Ashari Production-Grade Release Deadline:** End of Month 18.
 
 ---
 
-# 10. Eighteen-Month Development Schedule
+# 13. Budget Allocation and Financial Structure
 
-The following schedule establishes the intended execution sequence.
+**Total Proposed Budget: $350,000 USD**
+
+The budget is allocated according to high-level architectural ownership and development outcomes.
+
+It is not calculated from the number of Maven modules, Java packages, interfaces, classes, or individual implementation tasks.
+
+This distinction is important because the technical implementation may evolve during development.
+
+A component may be:
+
+- Implemented as one Maven module.
+- Split into multiple modules.
+- Combined with another component.
+- Refactored into different packages.
+- Replaced with another implementation.
+- Deferred when it is not required by the initial release.
+
+These changes must not automatically change the approved architectural budget.
+
+## 13.1 Primary Budget Allocation
+
+| Budget Category | Allocation |
+|---|---:|
+| Vangelroc Corporate Website | $35,000 |
+| Ashari Development | $285,000 |
+| Contingency Reserve | $30,000 |
+| **Total** | **$350,000** |
+
+## 13.2 Ashari Budget by Engineering Tier
+
+| Tier | Development Stage | Budget |
+|---|---|---:|
+| T1 | Foundation | $45,000 |
+| T2 | Platform Foundation | $70,000 |
+| T3 | Product Capabilities | $100,000 |
+| T4 | Production Engineering | $70,000 |
+| **Total Ashari Development** | | **$285,000** |
+
+## 13.3 Ashari Budget by High-Level Architecture
+
+The following table establishes architectural budget ownership.
+
+| Architectural Component | Allocation |
+|---|---:|
+| Ashari Platform | $65,000 |
+| Ashari Server | $85,000 |
+| Ashari Client | $85,000 |
+| Cross-Component Engineering, Quality, and Release | $50,000 |
+| **Total Ashari Development** | **$285,000** |
+
+This is a second view of the same $285,000 Ashari development allocation, not an additional budget.
+
+### Architectural Budget Responsibilities
+
+**Ashari Platform — $65,000**
+
+Covers reusable platform foundations, infrastructure, data and persistence, networking, security, configuration, and shared technical capabilities.
+
+**Ashari Server — $85,000**
+
+Covers backend application architecture, APIs, server-side business capabilities, user and finance services, Solana integration, market data, trading, and portfolio services.
+
+**Ashari Client — $85,000**
+
+Covers desktop application architecture, multi-platform development, user interface, wallet interaction, trading experience, portfolio interfaces, and desktop integration.
+
+**Cross-Component Engineering, Quality, and Release — $50,000**
+
+Covers work that supports multiple architectural components, including:
+
+- Integration engineering.
+- Architecture verification.
+- Automated testing.
+- Security verification.
+- Performance and reliability.
+- Multi-platform release engineering.
+- Production deployment.
+- Documentation.
+- Final production acceptance.
+
+The architectural allocations are funding envelopes. They do not require every potential component or package to be independently implemented.
+
+## 13.4 Budget Management Principle
+
+> The approved budget belongs to the architectural deliverables and their measurable outcomes, not to the number or names of low-level implementation modules.
+
+For example, if `ashari-infra-network-http` is eventually combined into another infrastructure module, its work remains part of the approved Platform Infrastructure scope.
+
+Similarly, if a trading component is split into multiple modules, the total approved Server allocation does not automatically increase.
+
+Any material scope expansion must go through formal change control.
+
+## 13.5 Contingency Reserve — $30,000
+
+The contingency reserve represents approximately 8.57% of the total program funding.
+
+It is reserved for:
+
+- Unexpected platform compatibility requirements.
+- Critical security remediation.
+- Additional testing infrastructure.
+- Unanticipated external integration expenses.
+- Necessary infrastructure replacements.
+- Critical production blockers.
+- Justified technical risks.
+
+The reserve is not automatically available for discretionary spending.
+
+All contingency spending requires documented justification and approval.
+
+---
+
+# 14. Eighteen-Month Development Schedule
+
+The complete program must be executed within 18 months.
 
 | Month | Major Development Activities |
 |---|---|
-| Month 1 | Website requirements, design, and initial implementation |
-| Month 2 | Website implementation and integration |
-| Month 3 | Website deployment and public release |
-| Month 4 | Ashari requirements, architecture, and desktop foundation |
-| Month 5 | Client foundation, server foundation, and shared infrastructure |
-| Month 6 | Client/server foundation verification and Tier 1 completion |
-| Month 7 | Server platform, data infrastructure, and Solana RPC |
-| Month 8 | Database, RPC, and wallet integration |
-| Month 9 | Wallet management and transaction infrastructure |
-| Month 10 | Transaction infrastructure completion and trading foundations |
-| Month 11 | Market data, token discovery, and trading engine |
-| Month 12 | Trading execution, portfolio, and desktop interface |
-| Month 13 | Trading, portfolio, and application integration |
-| Month 14 | Complete desktop experience and Tier 3 verification |
-| Month 15 | Security, testing, performance, and packaging |
-| Month 16 | Automated testing, reliability, and integration verification |
-| Month 17 | Multi-platform distribution and production hardening |
-| Month 18 | Final security review, production verification, and release |
+| Month 1 | Corporate website architecture, design, and initial implementation. |
+| Month 2 | Corporate website development and integration. |
+| Month 3 | Website production deployment and public release. |
+| Month 4 | Ashari requirements, architecture, and client foundation. |
+| Month 5 | Client, server, and platform foundations. |
+| Month 6 | Engineering automation and Tier 1 verification. |
+| Month 7 | Platform infrastructure and server foundations. |
+| Month 8 | Persistence, networking, security, and Solana integration. |
+| Month 9 | Solana infrastructure completion and product capability preparation. |
+| Month 10 | Wallet connectivity, transactions, and market data. |
+| Month 11 | Market data, token discovery, and trading capabilities. |
+| Month 12 | Trading engine, DEX integration, and portfolio functionality. |
+| Month 13 | Trading workflows and desktop application integration. |
+| Month 14 | Complete desktop experience and Tier 3 verification. |
+| Month 15 | Security, quality assurance, and performance engineering. |
+| Month 16 | Automated testing and multi-platform packaging. |
+| Month 17 | Production deployment, compatibility, and reliability verification. |
+| Month 18 | Final production review, documentation, and release. |
 
-The development schedule permits parallel work where dependencies allow.
+The schedule allows parallel development where dependencies permit.
 
-For example, desktop interface implementation may proceed while the server's market data and trading services are still being developed, provided that the relevant API contracts are established.
+For example, desktop interface development may proceed while backend market and trading services are being implemented, provided that the required API contracts have been established.
 
 ---
 
-# 11. Production-Grade Definition
+# 15. Architecture and Implementation Governance
 
-Completing the scheduled milestones does not automatically establish production readiness.
+## 15.1 Architectural Stability
+
+The three primary Ashari components must remain the governing architectural boundaries:
+
+1. Client.
+2. Server.
+3. Platform.
+
+Their internal implementation may evolve.
+
+The architecture does not require every listed component to become a separate Maven module.
+
+## 15.2 Component Creation Policy
+
+A component should become an independent Maven module when it has a meaningful architectural reason to exist independently.
+
+Recommended criteria:
+
+1. Clearly defined responsibility.
+2. Meaningful dependency boundary.
+3. Reusable functionality.
+4. Independent testing requirements.
+5. Independent versioning or distribution requirements.
+6. Consumption by multiple modules.
+7. Distinct implementation lifecycle.
+
+A component may initially exist as a package within an existing module and become an independent module later.
+
+Empty modules must not be created simply to make the architecture appear larger.
+
+## 15.3 Dependency Rules
+
+The implementation must maintain these boundaries:
+
+1. Platform infrastructure must not depend on Ashari server business modules.
+2. Server domain logic must not depend on database implementations.
+3. Server application services should depend on domain abstractions and application contracts.
+4. Infrastructure adapters should implement application-facing interfaces.
+5. Boot components should compose applications, infrastructure, and runtime environments.
+6. Client UI must not directly depend on server implementation modules.
+7. Solana provider integrations must not dictate the trading domain architecture.
+8. Shared platform modules must avoid product-specific business logic.
+9. External integrations must be isolated behind defined boundaries.
+10. Circular dependencies must be avoided.
+
+## 15.4 Maven Architecture
+
+Maven packaging should follow actual module responsibilities.
+
+| Packaging | Purpose |
+|---|---|
+| `pom` | Aggregator and/or parent POM. |
+| `jar` | Reusable Java library or application module. |
+| `war` | Web application archive where required. |
+
+Parent POM and aggregator POM responsibilities must remain conceptually separate.
+
+A project may perform both responsibilities, but its packaging and module relationships must be designed correctly.
+
+## 15.5 Naming Conventions
+
+| Prefix | Responsibility |
+|---|---|
+| `vngroc-ashari-*` | Product-level components. |
+| `ashari-platform-*` | Shared platform capabilities. |
+| `ashari-infra-*` | Technical infrastructure. |
+| `ashari-server-*` | Backend components. |
+| `ashari-client-*` | Desktop client components. |
+| `ashari-ui-*` | User interface components. |
+| `ashari-testing-*` | Testing capabilities. |
+| `ashari-development-*` | Developer tooling. |
+| `ashari-deployment-*` | Deployment and distribution. |
+
+The recommended server architecture profile is:
+
+`vngroc-ashari-server-standard`
+
+Architecture profile, software version, deployment environment, operating system, and processor architecture must remain independent concepts.
+
+---
+
+# 16. Production-Grade Acceptance Requirements
+
+Completing a development tier does not automatically establish production readiness.
 
 Ashari must satisfy measurable engineering and product requirements.
 
-## 11.1 Software Architecture
+## 16.1 Software Architecture
 
 - Clear separation of responsibilities.
-- Maintainable module boundaries.
+- Maintainable architectural boundaries.
 - Controlled dependencies.
 - Documented architectural decisions.
 - Independently testable components.
 - Consistent lifecycle management.
 - Extensible integration architecture.
 
-## 11.2 Multi-Platform Compatibility
+## 16.2 Multi-Platform Compatibility
 
 - Windows x64 compatibility.
-- macOS compatibility.
-- Linux compatibility.
+- macOS ARM64 compatibility.
+- Linux x64 compatibility.
+- Additional verified target combinations where included.
 - Platform-specific packaging.
 - Platform-specific installation verification.
 - Consistent application functionality.
 - Documented platform limitations.
 
-## 11.3 Blockchain Infrastructure
+## 16.3 Blockchain Infrastructure
 
 - Reliable RPC communication.
 - Correct account retrieval.
@@ -1454,7 +1708,7 @@ Ashari must satisfy measurable engineering and product requirements.
 - Failure recovery.
 - Transaction verification.
 
-## 11.4 Trading Quality
+## 16.4 Trading Quality
 
 - Validated trading parameters.
 - Accurate supported asset balances.
@@ -1464,9 +1718,9 @@ Ashari must satisfy measurable engineering and product requirements.
 - Reliable quote retrieval.
 - Transaction result verification.
 - Protection against unintended duplicate submissions.
-- Reliable transaction history.
+- Traceable transaction history.
 
-## 11.5 Application Security
+## 16.5 Application Security
 
 - Secure authentication.
 - Appropriate authorization.
@@ -1478,7 +1732,7 @@ Ashari must satisfy measurable engineering and product requirements.
 - Dependency vulnerability management.
 - Security review and remediation.
 
-## 11.6 Operational Reliability
+## 16.6 Operational Reliability
 
 - Structured logging.
 - Diagnostic capabilities.
@@ -1490,7 +1744,7 @@ Ashari must satisfy measurable engineering and product requirements.
 - Incident response procedures.
 - Maintenance procedures.
 
-## 11.7 Quality Assurance
+## 16.7 Quality Assurance
 
 - Unit testing.
 - Integration testing.
@@ -1505,13 +1759,13 @@ Production-grade status must be based on actual implementation evidence and veri
 
 ---
 
-# 12. Milestone Governance and Verification
+# 17. Milestone Governance and Verification
 
 Every milestone must have a unique identifier and documented completion requirements.
 
-## 12.1 Milestone Identification Convention
+## 17.1 Milestone Identification Convention
 
-Ashari milestones must use the following format:
+Ashari milestones use:
 
 `ashari-t{tier}-{sequence}`
 
@@ -1524,25 +1778,18 @@ ashari-t1-003
 
 ashari-t2-001
 ashari-t2-002
+ashari-t2-003
 
 ashari-t3-001
 ashari-t3-002
+ashari-t3-003
 
 ashari-t4-001
 ashari-t4-002
+ashari-t4-003
 ```
 
-### Identifier Components
-
-| Component | Meaning |
-|---|---|
-| ashari | Identifies the product. |
-| t1 | Identifies Tier 1. |
-| 001 | Identifies the milestone sequence. |
-
-The tier number identifies the engineering maturity level, while the final sequence identifies an individual milestone within that tier.
-
-Website milestones use their own namespace:
+Website milestones use:
 
 ```text
 vngroc-web-001
@@ -1550,7 +1797,7 @@ vngroc-web-002
 vngroc-web-003
 ```
 
-## 12.2 Milestone Status
+## 17.2 Milestone Status
 
 | Status | Description |
 |---|---|
@@ -1563,11 +1810,9 @@ vngroc-web-003
 | DEFERRED | Intentionally postponed. |
 | CANCELLED | Removed from the approved scope. |
 
-## 12.3 Required Completion Evidence
+## 17.3 Completion Evidence
 
-Every completed milestone must have supporting evidence.
-
-Examples include:
+Completed milestones must have supporting evidence where applicable:
 
 - Source code.
 - Git commit history.
@@ -1585,21 +1830,22 @@ Examples include:
 
 A proposed architecture does not count as an implemented feature.
 
-A module existing in a repository does not automatically mean that the module is complete.
+A Maven module existing in a repository does not automatically mean that the module is complete.
 
 A successful local build does not automatically mean that a product is production-ready.
 
 ---
 
-# 13. Budget Governance and Financial Accountability
+# 18. Budget Governance and Financial Accountability
 
-The $350,000 budget must be managed through a documented financial process.
+The $350,000 program budget must be managed through documented financial procedures.
 
-## 13.1 Budget Principles
+## 18.1 Financial Principles
 
 - Every allocation must have a defined purpose.
-- Milestone budgets must be tracked independently.
-- Development expenses must be documented.
+- Architectural budget envelopes must be tracked.
+- Milestone progress must be documented.
+- Development expenses must be recorded.
 - Compensation must be recorded.
 - Infrastructure expenses must be recorded.
 - External service expenses must be recorded.
@@ -1607,29 +1853,14 @@ The $350,000 budget must be managed through a documented financial process.
 - Scope changes must be documented.
 - Unused funding must not automatically be considered earned expenditure.
 
-## 13.2 Contingency Reserve
-
-The $30,000 contingency reserve is intended to address unforeseen requirements.
-
-Potential uses include:
-
-- Unexpected platform compatibility requirements.
-- Critical security remediation.
-- Additional testing infrastructure.
-- Unanticipated external integration expenses.
-- Infrastructure scaling requirements.
-- Necessary technical replacements.
-- Critical production blockers.
-
-All reserve usage must be justified and recorded.
-
-## 13.3 Financial Reporting
+## 18.2 Financial Reporting
 
 Recommended financial records include:
 
 - Budget Allocation Register.
 - Expense Register.
-- Milestone Financial Reports.
+- Architectural Budget Reports.
+- Milestone Progress Reports.
 - Compensation Records.
 - Infrastructure Expense Reports.
 - Contingency Approval Records.
@@ -1640,56 +1871,81 @@ Financial accountability must be maintained throughout the entire development pe
 
 ---
 
-# 14. Scope Management and Change Control
+# 19. Scope Management and Change Control
 
 The 18-month roadmap defines the initial approved development scope.
 
-However, new requirements may emerge during implementation.
+However, requirements may change as the product evolves.
 
-These requirements must be evaluated before being added to the current program.
+Each proposed change must identify:
 
-Each proposed scope change must identify:
+- Requested change.
+- Business justification.
+- Architectural impact.
+- Technical impact.
+- Security implications.
+- Implementation cost.
+- Schedule impact.
+- Dependencies.
+- Acceptance criteria.
+- Approval status.
 
-- The requested change.
-- Its business justification.
-- Its technical impact.
-- Its security implications.
-- Its implementation cost.
-- Its schedule impact.
-- Its dependencies.
-- Its acceptance criteria.
-- Its approval status.
+## 19.1 Low-Level Implementation Changes
 
-A requirement that cannot reasonably be completed within the existing schedule and budget should be evaluated for an extended milestone.
+Changes involving the following do not automatically require a budget amendment:
 
-The initial production-grade release must not be indefinitely delayed by continuously adding new features.
+- Package restructuring.
+- Maven module renaming.
+- Module consolidation.
+- Module separation.
+- Internal interface changes.
+- Implementation replacements.
+- Refactoring.
+- Changes in class organization.
+- Changes in internal dependency arrangements.
+
+These changes remain within the original architectural allocation when they do not materially expand the approved scope.
+
+## 19.2 Material Scope Changes
+
+A budget or schedule review may be necessary when a change introduces:
+
+- A new major product capability.
+- A new architectural component.
+- An additional supported operating system.
+- A substantial new external integration.
+- Significant new security requirements.
+- A new operational or compliance requirement.
+- A major increase in expected production capacity.
+
+Any approved change must preserve the overall funding limit unless an additional funding amendment is explicitly approved.
+
+The initial production-grade release must not be indefinitely delayed by continuously expanding the feature scope.
 
 ---
 
-# 15. Extended Development Milestones
+# 20. Extended Development Roadmap
 
 ## Beyond Initial Production Grade
 
-The initial 18-month program is intended to establish a production-grade Ashari application.
+The initial 18-month program establishes the first production-grade Ashari release.
 
-However, production grade does not mean that the product has reached its maximum possible engineering maturity.
+It does not mean every potential capability in the long-term architecture must be implemented.
 
-Ashari should remain upgradeable and extensible beyond the initial release.
+Future engineering tiers may include:
 
-Future improvements may include:
-
-### 15.1 Advanced Trading Infrastructure
+### T5 — Advanced Trading Infrastructure
 
 - Advanced order management.
-- Additional decentralized exchange integrations.
+- Additional DEX integrations.
 - Advanced routing.
 - Improved execution optimization.
 - Advanced trading analytics.
-- More sophisticated transaction simulation.
+- Improved transaction simulation.
 - Additional trading strategies.
 - Advanced portfolio analytics.
 
-### 15.2 Advanced Platform Infrastructure
+### T6 — Advanced Platform Infrastructure
 
 - Distributed server architecture.
 - Horizontal scaling.
@@ -1700,7 +1956,7 @@ Future improvements may include:
 - Additional RPC providers.
 - Dedicated integration services.
 
-### 15.3 Advanced Security
+### T7 — Advanced Security and Reliability
 
 - Independent penetration testing.
 - Additional security audits.
@@ -1708,17 +1964,9 @@ Future improvements may include:
 - Enhanced account protection.
 - Advanced transaction risk analysis.
 - Supply-chain security improvements.
-- Advanced application integrity verification.
+- Disaster recovery improvements.
 
-### 15.4 Additional Desktop Platforms
-
-- Additional operating system support.
-- ARM64 desktop optimization.
-- Additional packaging formats.
-- Advanced automatic update infrastructure.
-- Platform-specific native integrations.
-
-### 15.5 Ecosystem Expansion
+### T8 — Ecosystem and Product Expansion
 
 - Additional Solana ecosystem integrations.
 - Additional wallet providers.
@@ -1728,58 +1976,52 @@ Future improvements may include:
 - Potential open-source infrastructure contributions.
 - Additional Vangelroc product integrations.
 
-## 15.6 Extended Milestone Identification
+Extended milestones must use the existing identifier convention.
 
-Extended Ashari milestones must continue using the same identification convention.
-
-For example:
+Examples:
 
 ```text
 ashari-t5-001
 ashari-t5-002
-ashari-t5-003
 
 ashari-t6-001
 ashari-t6-002
+
+ashari-t7-001
+ashari-t7-002
+
+ashari-t8-001
+ashari-t8-002
 ```
 
-These represent future engineering tiers.
+These milestones are outside the initial $350,000 program.
 
-They are not included in the initial $350,000 budget unless specifically approved through a scope or funding amendment.
-
-Each extended milestone must have its own:
-
-- Engineering objective.
-- Development scope.
-- Budget.
-- Deadline.
-- Deliverables.
-- Acceptance criteria.
-- Supporting evidence.
-
-Future funding requests must be justified through completed engineering outcomes, demonstrated product capabilities, operational requirements, and an approved development proposal.
+Each future milestone must have its own engineering objective, scope, budget, deadline, deliverables, acceptance criteria, and completion evidence.
 
 ---
 
-# 16. Project Success Criteria
+# 21. Project Success Criteria
 
-The entire 18-month program will be evaluated against the following objectives.
+The entire 18-month development program will be evaluated against the following objectives.
 
 | Objective | Required Outcome |
 |---|---|
 | Corporate Website | Official Vangelroc website publicly deployed. |
-| Product Presentation | Ashari and additional startup/product pages published. |
+| Product Presentation | Ashari and other approved product pages published. |
+| Product Architecture | Established Client, Server, and Platform boundaries. |
+| Platform | Functional reusable technical infrastructure. |
 | Desktop Client | Functional Ashari desktop application. |
-| Platform Server | Functional independent Ashari backend platform. |
+| Backend Server | Functional independent Ashari server. |
 | Blockchain Integration | Validated Solana integration. |
 | Wallet Connectivity | Supported wallet integration. |
 | Transaction Infrastructure | Verified transaction lifecycle. |
 | Trading | Functional and tested swap execution. |
+| Market Data | Validated market and token information. |
 | Portfolio | Asset and portfolio management capabilities. |
 | Security | Verified application and transaction security controls. |
 | Quality Assurance | Documented testing and verification. |
 | Performance | Measured performance and reliability. |
-| Multi-Platform Distribution | Verified supported Windows, macOS, and Linux packages. |
+| Distribution | Verified supported desktop packages. |
 | Documentation | Technical and user documentation. |
 | Production Release | Initial production-grade Ashari release. |
 
@@ -1787,7 +2029,7 @@ The project is considered successfully completed when the required acceptance cr
 
 ---
 
-# 17. Final Development Commitment
+# 22. Final Development Commitment
 
 Vangelroc's proposed initial development program consists of:
 
@@ -1797,28 +2039,36 @@ Vangelroc's proposed initial development program consists of:
 | Primary Product | Ashari |
 | Total Funding | $350,000 USD |
 | Total Duration | 18 Months |
+| Corporate Website | Included |
 | Website Development | 3 Months |
+| Website Budget | $35,000 |
 | Ashari Development | 15 Months |
+| Ashari Budget | $285,000 |
+| Contingency Reserve | $30,000 |
 | Ashari Client | Included |
 | Ashari Server | Included |
-| Windows Support | Included |
-| macOS Support | Included |
-| Linux Support | Included |
+| Ashari Platform | Included |
+| Platform Infrastructure | Included |
+| Windows Support | Included, subject to target architecture verification |
+| macOS Support | Included, subject to target architecture verification |
+| Linux Support | Included, subject to target architecture verification |
 | Initial Production-Grade Objective | Included |
 | Extended Development | Separate future milestones and funding |
 
 The initial objective is to establish Vangelroc's public corporate presence and deliver Ashari as a production-grade multi-platform Solana trading application.
 
-The project must prioritize:
+The program must prioritize:
 
 1. Engineering correctness.
 2. Security.
 3. Maintainability.
-4. Platform compatibility.
-5. Reliability.
-6. Measurable product functionality.
-7. Documented implementation evidence.
-8. Long-term extensibility.
+4. Architectural stability.
+5. Platform compatibility.
+6. Reliability.
+7. Measurable product functionality.
+8. Documented implementation evidence.
+9. Financial accountability.
+10. Long-term extensibility.
 
 The 18-month program is the initial development commitment, not the end of Ashari's engineering lifecycle.
 
@@ -1826,21 +2076,22 @@ Ashari must be designed so that future engineering tiers can improve its archite
 
 ---
 
-# 18. Document Information
+# 23. Document Information
 
 | Property | Value |
 |---|---|
 | Document | Vangelroc 18-Month Development Roadmap |
 | Organization | Vangelroc |
 | Product | Ashari |
-| Document Version | 2.0 |
+| Document Version | 3.0 |
 | Document Status | PROPOSED |
 | Total Budget | $350,000 USD |
 | Development Duration | 18 Months |
 | Website Deadline | Month 3 |
 | Ashari Deadline | Month 18 |
 | Initial Production Objective | Production-Grade |
+| Architecture | Modular Client, Server, and Platform |
 | Maintained By | Vangelroc Engineering |
-| Last Updated | 2026-12-10 |
+| Last Updated | 2026-12-11 |
 
 **End of Document.**
